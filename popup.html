@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Extensão de Privacidade</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Extensão de Privacidade</h1>
+        <p id="page-domain">Aguardando pagina...</p>
+      </div>
+      <button id="refresh" type="button">Atualizar analise</button>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="summary-title">
+        <h2 id="summary-title">Resumo</h2>
+        <div id="summary" class="metric-grid"></div>
+      </section>
+
+      <section class="section" aria-labelledby="score-title">
+        <h2 id="score-title">Privacy Score</h2>
+        <div id="score-card" class="score-card">
+          <div id="score-value" class="score-value">100</div>
+          <div>
+            <p id="score-label" class="score-label">Boa privacidade</p>
+            <ul id="score-reasons" class="compact-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="third-party-title">
+        <h2 id="third-party-title">Terceiros</h2>
+        <div id="third-parties"></div>
+      </section>
+
+      <section class="section" aria-labelledby="cookies-title">
+        <h2 id="cookies-title">Cookies</h2>
+        <div id="cookies" class="metric-grid"></div>
+      </section>
+
+      <section class="section" aria-labelledby="storage-title">
+        <h2 id="storage-title">Storage</h2>
+        <div id="storage"></div>
+      </section>
+
+      <section class="section" aria-labelledby="fingerprinting-title">
+        <h2 id="fingerprinting-title">Fingerprinting</h2>
+        <div id="fingerprinting"></div>
+      </section>
+
+      <section class="section" aria-labelledby="syncing-title">
+        <h2 id="syncing-title">Cookie Syncing</h2>
+        <div id="cookie-syncing"></div>
+      </section>
+
+      <section class="section" aria-labelledby="hijacking-title">
+        <h2 id="hijacking-title">Hijacking/Hooking</h2>
+        <div id="hijacking"></div>
+      </section>
+
+      <section class="section" aria-labelledby="technical-title">
+        <h2 id="technical-title">Detalhes tecnicos</h2>
+        <div id="technical"></div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

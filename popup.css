@@ -1,0 +1,264 @@
+:root {
+  color-scheme: light;
+  --bg: #f7f8fa;
+  --panel: #ffffff;
+  --text: #1f2933;
+  --muted: #64748b;
+  --border: #d9e2ec;
+  --good: #147d64;
+  --moderate: #b7791f;
+  --attention: #c05621;
+  --risk: #b91c1c;
+  --accent: #2563eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 460px;
+  min-height: 540px;
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+h2 {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+button {
+  min-width: 126px;
+  padding: 8px 10px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: progress;
+  opacity: 0.72;
+}
+
+main {
+  min-width: 0;
+  padding: 12px;
+}
+
+.section {
+  min-width: 0;
+  margin-bottom: 12px;
+  padding: 12px;
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.metric {
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fbfdff;
+}
+
+.metric strong {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.metric span,
+#page-domain,
+.muted {
+  color: var(--muted);
+}
+
+.metric span {
+  display: block;
+}
+
+.meta-line {
+  margin-top: 3px;
+  font-size: 12px;
+}
+
+#page-domain,
+.muted,
+.compact-list li,
+.domain-list li,
+.event-list li {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.score-card {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+
+.score-value {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--good);
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.score-label {
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.score-good .score-value {
+  background: var(--good);
+}
+
+.score-moderate .score-value {
+  background: var(--moderate);
+}
+
+.score-attention .score-value {
+  background: var(--attention);
+}
+
+.score-risk .score-value {
+  background: var(--risk);
+}
+
+.compact-list,
+.domain-list,
+.event-list {
+  margin: 0;
+  padding-left: 18px;
+  max-width: 100%;
+}
+
+.compact-list li,
+.domain-list li,
+.event-list li {
+  min-width: 0;
+  margin: 4px 0;
+}
+
+.url-text {
+  display: block;
+  max-width: 100%;
+  margin-top: 2px;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  margin: 8px 0 10px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  max-width: 100%;
+  padding: 5px 10px;
+  overflow-wrap: anywhere;
+  border-radius: 8px;
+  background: #e8eef7;
+  color: #243b53;
+  font-size: 12px;
+  line-height: 1.25;
+  word-break: break-word;
+}
+
+.storage-list {
+  display: grid;
+  gap: 10px;
+}
+
+.storage-row {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.storage-row .pill-row {
+  margin: 0;
+}
+
+.storage-list + .metric {
+  margin-top: 10px;
+}
+
+.metric + .pill-row {
+  margin-top: 8px;
+}
+
+.alert {
+  padding: 8px;
+  border-left: 4px solid var(--attention);
+  background: #fff7ed;
+  color: #7c2d12;
+}
+
+.empty {
+  color: var(--muted);
+}
